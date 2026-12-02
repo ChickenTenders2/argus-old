@@ -24034,3 +24034,84 @@ _None today_
 ──────────────────────────────
 _Scanned 746 tickers • Top 12 picks shown_
 
+--- 2026-12-02 17:21:33 ---
+👁 *Argus Daily Scan — 02 Dec 2026*
+──────────────────────────────
+*🚀 Highest scoring picks*
+_None today_
+*📌 High scoring picks*
+🟡 WATCHLIST
+*SLSN* — Score: *59/100*
+⚡ _Previously flagged 1x since 02 Dec 2026 — signals strengthening_
+💰 Price: $2.01 | Cap: $142M
+📊 Rev growth 38% | ROE 10% | FCF positive | P/S 2.3x | 6mo Momentum +49% | Above 50MA | Above 200MA | RS vs IWM +140% | Inst. 5% (undiscovered) | Cap $142M | 🏆 Runner sim 71%
+
+🟡 WATCHLIST
+*NLST* — Score: *55/100*
+⚡ _Previously flagged 1x since 02 Dec 2026 — signals strengthening_
+💰 Price: $5.58 | Cap: $2165M
+📊 Rev growth 149% | ROE 129% | FCF positive | PEG 0.6 | 6mo Momentum +79% | Above 200MA | RS vs IWM +6% | Inst. 0% (undiscovered) | Cap $2165M | 8-K: Officer/Director Change | 8-K: Other Events | 8-K: 8-K Event
+
+🟡 WATCHLIST
+*DCTH* — Score: *52/100*
+⚡ _Previously flagged 1x since 02 Dec 2026 — signals strengthening_
+💰 Price: $20.27 | Cap: $705M
+📊 Rev growth 71% | EPS growth 750% | Gross margin 88% | FCF positive | PEG 0.3 | 6mo Momentum +88% | Above 50MA | Above 200MA | RS vs IWM +29% | Cap $705M
+
+🟡 WATCHLIST
+*RCEL* — Score: *52/100*
+⚡ _Previously flagged 1x since 02 Dec 2026 — signals strengthening_
+💰 Price: $16.6 | Cap: $526M
+📊 Rev growth 53% | Gross margin 82% | 6mo Momentum +281% | Above 50MA | Above 200MA | RS vs IWM +58% | Inst. 30% | Cap $526M
+
+🟡 WATCHLIST
+*CRCT* — Score: *51/100*
+⚡ _Previously flagged 1x since 02 Dec 2026 — signals strengthening_
+💰 Price: $9.31 | Cap: $1939M
+📊 Rev growth 11% | EPS growth 34% | ROE 25% | Gross margin 56% | FCF positive | PEG 0.9 | P/S 2.7x | 6mo Momentum +131% | Above 50MA | Above 200MA | RS vs IWM +65% | Inst. 57% | Cap $1939M | 🏆 Runner sim 64%
+
+🟡 WATCHLIST
+*WKC* — Score: *51/100*
+⚡ _Previously flagged 1x since 02 Dec 2026 — signals strengthening_
+💰 Price: $36.69 | Cap: $1877M
+📊 Rev growth 41% | EPS growth 52% | FCF positive | P/S 0.0x | 6mo Momentum +25% | Above 50MA | Above 200MA | RS vs IWM +11% | Cap $1877M | High squeeze potential (31% short, 11.4d cover)
+
+🟡 WATCHLIST
+*CBRL* — Score: *51/100*
+⚡ _Previously flagged 1x since 02 Dec 2026 — signals strengthening_
+💰 Price: $74.55 | Cap: $1666M
+📊 EPS growth 85% | FCF positive | P/S 0.5x | 6mo Momentum +128% | Above 50MA | Above 200MA | RS vs IWM +44% | Cap $1666M | High squeeze potential (29% short, 6.6d cover) | 8-K: Earnings Results | 8-K: 8-K Event | 🏆 Runner sim 70%
+
+🟡 WATCHLIST
+*ANGX* — Score: *51/100*
+⚡ _Previously flagged 1x since 02 Dec 2026 — signals strengthening_
+💰 Price: $4.73 | Cap: $929M
+📊 Rev growth 108% | Gross margin 60% | P/S 1.9x | 6mo Momentum +54% | Above 50MA | Above 200MA | RS vs IWM +11% | Inst. 36% | Cap $929M | 🏆 Runner sim 70%
+
+🟡 WATCHLIST
+*UPBD* — Score: *50/100*
+⚡ _Previously flagged 1x since 02 Dec 2026 — signals strengthening_
+💰 Price: $28.89 | Cap: $1684M
+📊 EPS growth 164% | ROE 15% | Gross margin 50% | FCF positive | PEG 0.1 | P/S 0.4x | 6mo Momentum +66% | Above 50MA | Above 200MA | RS vs IWM +65% | Cap $1684M | Squeeze setup (16% short, 5.6d cover) | 🏆 Runner sim 67%
+
+🟡 WATCHLIST
+*CRON* — Score: *50/100*
+⚡ _Previously flagged 1x since 02 Dec 2026 — signals strengthening_
+💰 Price: $3.38 | Cap: $1237M
+📊 Rev growth 75% | Gross margin 46% | FCF positive | PEG 0.3 | 6mo Momentum +21% | Above 50MA | Above 200MA | RS vs IWM +10% | Inst. 16% | Cap $1237M | 🏆 Runner sim 65%
+
+🟡 WATCHLIST
+*INN* — Score: *50/100*
+⚡ _Previously flagged 1x since 02 Dec 2026 — signals strengthening_
+💰 Price: $6.8 | Cap: $822M
+📊 Gross margin 43% | FCF positive | P/S 1.1x | 6mo Momentum +17% | Above 50MA | Above 200MA | ⚡ Volume spike 2x | RS vs IWM +26% | Cap $822M | 8-K: Reg FD Disclosure | 8-K: Other Events | 8-K: 8-K Event | 🏆 Runner sim 62%
+
+🟡 WATCHLIST
+*JEM* — Score: *49/100*
+⚡ _Previously flagged 1x since 02 Dec 2026 — signals strengthening_
+💰 Price: $20.31 | Cap: $217M
+📊 FCF positive | P/S 2.2x | Above 50MA | Above 200MA | ⚡ Volume spike 2x | RS vs IWM +378% | Inst. 0% (undiscovered) | Cap $217M | Tight float 0.1M shares | 🏆 Runner sim 64%
+
+──────────────────────────────
+_Scanned 735 tickers • Top 12 picks shown_
+
