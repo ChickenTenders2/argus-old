@@ -24200,3 +24200,84 @@ _None today_
 ──────────────────────────────
 _Scanned 731 tickers • Top 12 picks shown_
 
+--- 2026-12-03 21:24:00 ---
+👁 *Argus Daily Scan — 03 Dec 2026*
+──────────────────────────────
+*🚀 Highest scoring picks*
+_None today_
+*📌 High scoring picks*
+🟡 WATCHLIST
+*SLSN* — Score: *63/100*
+⚡ _Previously flagged 1x since 03 Dec 2026 — signals strengthening_
+💰 Price: $2.2 | Cap: $155M
+📊 Rev growth 38% | ROE 10% | FCF positive | P/S 2.6x | 6mo Momentum +68% | Above 50MA | Above 200MA | RS vs IWM +165% | Inst. 5% (undiscovered) | Cap $155M | 8-K: Reg FD Disclosure | 8-K: Other Events | 8-K: 8-K Event
+
+🟡 WATCHLIST
+*SCZM* — Score: *57/100*
+⚡ _Previously flagged 1x since 03 Dec 2026 — signals strengthening_
+💰 Price: $8.57 | Cap: $797M
+📊 Rev growth 92% | EPS growth 122% | ROE 29% | Gross margin 43% | FCF positive | PEG 0.1 | P/S 1.6x | 6mo Momentum +34% | Above 50MA | Above 200MA | ⚡ Volume spike 1.5x | Inst. 14% | Cap $797M
+
+🟡 WATCHLIST
+*LAES* — Score: *56/100*
+⚡ _Previously flagged 1x since 03 Dec 2026 — signals strengthening_
+💰 Price: $3.53 | Cap: $794M
+📊 Rev growth 131% | Gross margin 53% | 6mo Momentum +10% | Above 50MA | Above 200MA | ⚡ Volume spike 2x | RS vs IWM +52% | Inst. 8% (undiscovered) | Cap $794M
+
+🟡 WATCHLIST
+*EVER* — Score: *53/100*
+⚡ _Previously flagged 1x since 03 Dec 2026 — signals strengthening_
+💰 Price: $28.64 | Cap: $1016M
+📊 Rev growth 25% | ROE 50% | Gross margin 98% | FCF positive | PEG 0.1 | P/S 1.3x | 6mo Momentum +48% | Above 50MA | Above 200MA | RS vs IWM +21% | Cap $1016M | High squeeze potential (25% short, 8.9d cover) | Options: bullish call flow
+
+🟡 WATCHLIST
+*VGAS* — Score: *52/100*
+⚡ _Previously flagged 1x since 03 Dec 2026 — signals strengthening_
+💰 Price: $2.85 | Cap: $191M
+📊 Cash runway 37q | Pre-revenue | 6mo Momentum +89% | Above 50MA | Above 200MA | RS vs IWM +119% | Inst. 5% (undiscovered) | Cap $191M | Tight float 4.2M shares | 8-K: Other Events | 8-K: 8-K Event
+
+🟡 WATCHLIST
+*DCTH* — Score: *52/100*
+⚡ _Previously flagged 1x since 03 Dec 2026 — signals strengthening_
+💰 Price: $20.7 | Cap: $720M
+📊 Rev growth 71% | EPS growth 750% | Gross margin 88% | FCF positive | PEG 0.3 | 6mo Momentum +94% | Above 50MA | Above 200MA | RS vs IWM +32% | Cap $720M
+
+🟡 WATCHLIST
+*RCEL* — Score: *52/100*
+⚡ _Previously flagged 1x since 03 Dec 2026 — signals strengthening_
+💰 Price: $15.87 | Cap: $503M
+📊 Rev growth 53% | Gross margin 82% | 6mo Momentum +280% | Above 50MA | Above 200MA | RS vs IWM +48% | Inst. 30% | Cap $503M
+
+🟡 WATCHLIST
+*ALEC* — Score: *52/100*
+⚡ _Previously flagged 1x since 03 Dec 2026 — signals strengthening_
+💰 Price: $3.28 | Cap: $488M
+📊 Rev growth 4896% | ROE 48% | Gross margin 42% | P/S 2.8x | 6mo Momentum +101% | Above 50MA | Above 200MA | ⚡ Volume spike 2x | RS vs IWM +40% | Cap $488M
+
+🟡 WATCHLIST
+*CRCT* — Score: *51/100*
+⚡ _Previously flagged 1x since 03 Dec 2026 — signals strengthening_
+💰 Price: $9.2 | Cap: $1916M
+📊 Rev growth 11% | EPS growth 34% | ROE 25% | Gross margin 56% | FCF positive | PEG 0.9 | P/S 2.7x | 6mo Momentum +127% | Above 50MA | Above 200MA | RS vs IWM +72% | Inst. 57% | Cap $1916M | 🏆 Runner sim 64%
+
+🟡 WATCHLIST
+*ELOG* — Score: *51/100*
+⚡ _Previously flagged 1x since 03 Dec 2026 — signals strengthening_
+💰 Price: $2.42 | Cap: $61M
+📊 P/S 1.3x | 6mo Momentum +100% | Above 50MA | Above 200MA | ⚡ Volume spike 1.5x | RS vs IWM +267% | Inst. 0% (undiscovered) | Cap $61M | 🏆 Runner sim 69%
+
+🟡 WATCHLIST
+*WKC* — Score: *51/100*
+⚡ _Previously flagged 1x since 03 Dec 2026 — signals strengthening_
+💰 Price: $36.97 | Cap: $1891M
+📊 Rev growth 41% | EPS growth 52% | FCF positive | P/S 0.0x | 6mo Momentum +26% | Above 50MA | Above 200MA | RS vs IWM +11% | Cap $1891M | High squeeze potential (31% short, 11.4d cover)
+
+🟡 WATCHLIST
+*UPBD* — Score: *50/100*
+⚡ _Previously flagged 1x since 03 Dec 2026 — signals strengthening_
+💰 Price: $29.62 | Cap: $1727M
+📊 EPS growth 164% | ROE 15% | Gross margin 50% | FCF positive | PEG 0.1 | P/S 0.4x | 6mo Momentum +70% | Above 50MA | Above 200MA | RS vs IWM +66% | Cap $1727M | Squeeze setup (16% short, 5.6d cover) | 🏆 Runner sim 67%
+
+──────────────────────────────
+_Scanned 750 tickers • Top 12 picks shown_
+
