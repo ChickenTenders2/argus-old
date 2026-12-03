@@ -24119,3 +24119,84 @@ _Scanned 735 tickers • Top 12 picks shown_
 👁 *Argus Daily Scan — 03 Dec 2026*
 No high-conviction picks found today. Market may be choppy.
 
+--- 2026-12-03 16:53:35 ---
+👁 *Argus Daily Scan — 03 Dec 2026*
+──────────────────────────────
+*🚀 Highest scoring picks*
+_None today_
+*📌 High scoring picks*
+🟡 WATCHLIST
+*SLSN* — Score: *63/100*
+⚡ _Previously flagged 1x since 03 Dec 2026 — signals strengthening_
+💰 Price: $2.22 | Cap: $157M
+📊 Rev growth 38% | ROE 10% | FCF positive | P/S 2.6x | 6mo Momentum +69% | Above 50MA | Above 200MA | RS vs IWM +168% | Inst. 5% (undiscovered) | Cap $157M | 8-K: Reg FD Disclosure | 8-K: Other Events | 8-K: 8-K Event
+
+🟡 WATCHLIST
+*LAES* — Score: *57/100*
+⚡ _Previously flagged 1x since 03 Dec 2026 — signals strengthening_
+💰 Price: $3.91 | Cap: $881M
+📊 Rev growth 131% | Gross margin 53% | 6mo Momentum +22% | Above 50MA | Above 200MA | ⚡ Volume spike 2x | RS vs IWM +68% | Inst. 8% (undiscovered) | Cap $881M
+
+🟡 WATCHLIST
+*SCZM* — Score: *53/100*
+⚡ _Previously flagged 1x since 03 Dec 2026 — signals strengthening_
+💰 Price: $8.5 | Cap: $790M
+📊 Rev growth 92% | EPS growth 122% | ROE 29% | Gross margin 43% | FCF positive | PEG 0.1 | P/S 1.6x | 6mo Momentum +33% | Above 50MA | Above 200MA | Inst. 14% | Cap $790M
+
+🟡 WATCHLIST
+*VGAS* — Score: *52/100*
+⚡ _Previously flagged 1x since 03 Dec 2026 — signals strengthening_
+💰 Price: $2.77 | Cap: $186M
+📊 Cash runway 37q | Pre-revenue | 6mo Momentum +83% | Above 50MA | Above 200MA | RS vs IWM +113% | Inst. 5% (undiscovered) | Cap $186M | Tight float 4.2M shares | 8-K: Other Events | 8-K: 8-K Event
+
+🟡 WATCHLIST
+*RCEL* — Score: *52/100*
+⚡ _Previously flagged 1x since 03 Dec 2026 — signals strengthening_
+💰 Price: $15.99 | Cap: $507M
+📊 Rev growth 53% | Gross margin 82% | 6mo Momentum +283% | Above 50MA | Above 200MA | RS vs IWM +49% | Inst. 30% | Cap $507M
+
+🟡 WATCHLIST
+*DCTH* — Score: *52/100*
+⚡ _Previously flagged 1x since 03 Dec 2026 — signals strengthening_
+💰 Price: $20.43 | Cap: $711M
+📊 Rev growth 71% | EPS growth 750% | Gross margin 88% | FCF positive | PEG 0.3 | 6mo Momentum +92% | Above 50MA | Above 200MA | RS vs IWM +31% | Cap $711M
+
+🟡 WATCHLIST
+*CRCT* — Score: *51/100*
+⚡ _Previously flagged 1x since 03 Dec 2026 — signals strengthening_
+💰 Price: $9.09 | Cap: $1893M
+📊 Rev growth 11% | EPS growth 34% | ROE 25% | Gross margin 56% | FCF positive | PEG 0.9 | P/S 2.7x | 6mo Momentum +125% | Above 50MA | Above 200MA | RS vs IWM +71% | Inst. 57% | Cap $1893M | 🏆 Runner sim 64%
+
+🟡 WATCHLIST
+*UPBD* — Score: *50/100*
+⚡ _Previously flagged 1x since 03 Dec 2026 — signals strengthening_
+💰 Price: $29.22 | Cap: $1704M
+📊 EPS growth 164% | ROE 15% | Gross margin 50% | FCF positive | PEG 0.1 | P/S 0.4x | 6mo Momentum +67% | Above 50MA | Above 200MA | RS vs IWM +64% | Cap $1704M | Squeeze setup (16% short, 5.6d cover) | 🏆 Runner sim 67%
+
+🟡 WATCHLIST
+*EMBC* — Score: *47/100*
+⚡ _Previously flagged 1x since 03 Dec 2026 — signals strengthening_
+💰 Price: $7.41 | Cap: $406M
+📊 Rev growth 13% | EPS growth 163% | Gross margin 60% | FCF positive | PEG 0.2 | P/S 0.4x | 6mo Momentum +120% | Above 50MA | Above 200MA | RS vs IWM +34% | Cap $406M | 8-K: Earnings Results | 8-K: 8-K Event
+
+🟡 WATCHLIST
+*ELOG* — Score: *47/100*
+⚡ _Previously flagged 1x since 03 Dec 2026 — signals strengthening_
+💰 Price: $2.43 | Cap: $62M
+📊 P/S 1.3x | 6mo Momentum +101% | Above 50MA | Above 200MA | RS vs IWM +269% | Inst. 0% (undiscovered) | Cap $62M | 🏆 Runner sim 73%
+
+🟡 WATCHLIST
+*POWW* — Score: *44/100*
+⚡ _Previously flagged 1x since 03 Dec 2026 — signals strengthening_
+💰 Price: $2.79 | Cap: $313M
+📊 Rev growth 15% | EPS growth 78% | Gross margin 87% | FCF positive | 6mo Momentum +40% | Above 50MA | Above 200MA | RS vs IWM +35% | Inst. 59% | Cap $313M
+
+🟡 WATCHLIST
+*PTLO* — Score: *44/100*
+⚡ _Previously flagged 1x since 03 Dec 2026 — signals strengthening_
+💰 Price: $6.28 | Cap: $457M
+📊 EPS growth 255% | FCF positive | P/S 0.6x | 6mo Momentum +58% | Above 50MA | Above 200MA | RS vs IWM +49% | Cap $457M | 🏆 Runner sim 61%
+
+──────────────────────────────
+_Scanned 731 tickers • Top 12 picks shown_
+
