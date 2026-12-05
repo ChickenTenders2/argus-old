@@ -24370,3 +24370,84 @@ _None today_
 ──────────────────────────────
 _Scanned 732 tickers • Top 12 picks shown_
 
+--- 2026-12-05 03:29:04 ---
+👁 *Argus Daily Scan — 05 Dec 2026*
+──────────────────────────────
+*🚀 Highest scoring picks*
+_None today_
+*📌 High scoring picks*
+🟡 WATCHLIST
+*SLSN* — Score: *50/100*
+⚡ _Previously flagged 1x since 05 Dec 2026 — signals strengthening_
+💰 Price: $2.04 | Cap: $144M
+📊 Rev growth 38% | ROE 10% | FCF positive | P/S 2.4x | 6mo Momentum +70% | Above 50MA | Above 200MA | RS vs IWM +141% | Inst. 5% (undiscovered) | Cap $144M | 8-K: Reg FD Disclosure | 8-K: Other Events | 8-K: 8-K Event | Bear Regime Adj
+
+🟡 WATCHLIST
+*ETON* — Score: *47/100*
+⚡ _Previously flagged 1x since 05 Dec 2026 — signals strengthening_
+💰 Price: $72.16 | Cap: $2081M
+📊 Rev growth 158% | ROE 91% | Gross margin 71% | FCF positive | PEG 0.3 | 6mo Momentum +141% | Above 50MA | Above 200MA | ⚡ Volume spike 2x | RS vs IWM +28% | Cap $2081M | Options: bullish call flow | Bear Regime Adj
+
+🟡 WATCHLIST
+*DCTH* — Score: *43/100*
+⚡ _Previously flagged 1x since 05 Dec 2026 — signals strengthening_
+💰 Price: $20.88 | Cap: $726M
+📊 Rev growth 71% | EPS growth 750% | Gross margin 88% | FCF positive | PEG 0.3 | 6mo Momentum +91% | Above 50MA | Above 200MA | RS vs IWM +36% | Cap $726M | Bear Regime Adj
+
+🟡 WATCHLIST
+*SWBI* — Score: *43/100*
+⚡ _Previously flagged 1x since 05 Dec 2026 — signals strengthening_
+💰 Price: $16.49 | Cap: $888M
+📊 Rev growth 22% | EPS growth 100% | FCF positive | PEG 0.3 | P/S 1.5x | 6mo Momentum +15% | Above 50MA | Above 200MA | ⚡ Volume spike 2x | RS vs IWM +32% | Inst. 58% | Cap $888M | 8-K: Earnings Results | Bear Regime Adj
+
+🟡 WATCHLIST
+*LAES* — Score: *43/100*
+⚡ _Previously flagged 1x since 05 Dec 2026 — signals strengthening_
+💰 Price: $3.37 | Cap: $762M
+📊 Rev growth 131% | Gross margin 53% | Above 50MA | Above 200MA | ⚡ Volume spike 2x | RS vs IWM +44% | Inst. 8% (undiscovered) | Cap $762M | 🏆 Runner sim 61% | Bear Regime Adj
+
+🟡 WATCHLIST
+*CBIO* — Score: *42/100*
+⚡ _Previously flagged 1x since 05 Dec 2026 — signals strengthening_
+💰 Price: $23.88 | Cap: $998M
+📊 Gross margin 100% | 6mo Momentum +38% | Above 50MA | Above 200MA | ⚡ Volume spike 2x | RS vs IWM +23% | Cap $998M | Squeeze setup (18% short, 18.1d cover) | 8-K: Other Events | 8-K: 8-K Event | 8-K: Other Events | 🏆 Runner sim 75% (near historical runners) | Bear Regime Adj
+
+🟡 WATCHLIST
+*SCZM* — Score: *42/100*
+⚡ _Previously flagged 1x since 05 Dec 2026 — signals strengthening_
+💰 Price: $8.43 | Cap: $784M
+📊 Rev growth 92% | EPS growth 122% | ROE 29% | Gross margin 43% | FCF positive | PEG 0.1 | P/S 1.6x | 6mo Momentum +33% | Above 50MA | Above 200MA | Inst. 14% | Cap $784M | Bear Regime Adj
+
+🟡 WATCHLIST
+*VGAS* — Score: *42/100*
+⚡ _Previously flagged 1x since 05 Dec 2026 — signals strengthening_
+💰 Price: $2.65 | Cap: $178M
+📊 Cash runway 37q | Pre-revenue | 6mo Momentum +74% | Above 50MA | Above 200MA | RS vs IWM +105% | Inst. 5% (undiscovered) | Cap $178M | Tight float 4.2M shares | 8-K: Other Events | 8-K: 8-K Event | Bear Regime Adj
+
+🟡 WATCHLIST
+*ELOG* — Score: *41/100*
+⚡ _Previously flagged 1x since 05 Dec 2026 — signals strengthening_
+💰 Price: $2.48 | Cap: $63M
+📊 P/S 1.4x | 6mo Momentum +107% | Above 50MA | Above 200MA | ⚡ Volume spike 2x | RS vs IWM +287% | Inst. 0% (undiscovered) | Cap $63M | 🏆 Runner sim 69% | Bear Regime Adj
+
+🟡 WATCHLIST
+*CRCT* — Score: *41/100*
+⚡ _Previously flagged 1x since 05 Dec 2026 — signals strengthening_
+💰 Price: $9.32 | Cap: $1941M
+📊 Rev growth 11% | EPS growth 34% | ROE 25% | Gross margin 56% | FCF positive | PEG 0.9 | P/S 2.7x | 6mo Momentum +128% | Above 50MA | Above 200MA | RS vs IWM +77% | Inst. 57% | Cap $1941M | 🏆 Runner sim 64% | Bear Regime Adj
+
+🟡 WATCHLIST
+*EVER* — Score: *41/100*
+⚡ _Previously flagged 1x since 05 Dec 2026 — signals strengthening_
+💰 Price: $28.81 | Cap: $1022M
+📊 Rev growth 25% | ROE 50% | Gross margin 98% | FCF positive | PEG 0.1 | P/S 1.3x | 6mo Momentum +49% | Above 50MA | Above 200MA | RS vs IWM +22% | Cap $1022M | High squeeze potential (25% short, 8.9d cover) | Bear Regime Adj
+
+🟡 WATCHLIST
+*WKC* — Score: *41/100*
+⚡ _Previously flagged 1x since 05 Dec 2026 — signals strengthening_
+💰 Price: $37.32 | Cap: $1909M
+📊 Rev growth 41% | EPS growth 52% | FCF positive | P/S 0.0x | 6mo Momentum +25% | Above 50MA | Above 200MA | RS vs IWM +12% | Cap $1909M | High squeeze potential (31% short, 11.4d cover) | Bear Regime Adj
+
+──────────────────────────────
+_Scanned 733 tickers • Top 12 picks shown_
+
