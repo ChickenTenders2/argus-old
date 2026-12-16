@@ -25532,3 +25532,84 @@ _None today_
 ──────────────────────────────
 _Scanned 2232 tickers • Top 12 picks shown_
 
+--- 2026-12-16 10:17:14 ---
+👁 *Argus Daily Scan — 16 Dec 2026*
+──────────────────────────────
+*🚀 Highest scoring picks*
+_None today_
+*📌 High scoring picks*
+🟡 WATCHLIST
+*PFX* — Score: *41/100*
+⚡ _Previously flagged 1x since 16 Dec 2026 — signals strengthening_
+💰 Price: $43.53 | Cap: $84M
+📊 EPS growth 104% | Gross margin 100% | PEG 0.2 | P/S 3.4x | Above 50MA | Above 200MA | Inst. 17% | Cap $84M | Tight float 1.4M shares | 8-K: Earnings Results | 8-K: 8-K Event | 🏆 Runner sim 67% | Neutral Regime Adj
+
+🟡 WATCHLIST
+*ZENA* — Score: *37/100*
+⚡ _Previously flagged 1x since 16 Dec 2026 — signals strengthening_
+💰 Price: $nan | Cap: $73M
+📊 Rev growth 316% | Gross margin 100% | P/S 2.7x | ⚡ Volume spike 2x | Inst. 5% (undiscovered) | Cap $73M | Neutral Regime Adj
+
+🟡 WATCHLIST
+*VNCE* — Score: *35/100*
+⚡ _Previously flagged 1x since 16 Dec 2026 — signals strengthening_
+💰 Price: $nan | Cap: $100M
+📊 Rev growth 12% | ROE 14% | Gross margin 53% | FCF positive | P/S 0.3x | ⚡ Volume spike 2x | Inst. 15% | Cap $100M | Tight float 4.2M shares | 8-K: Earnings Results | 8-K: 8-K Event | 🏆 Runner sim 69% | Neutral Regime Adj
+
+🟡 WATCHLIST
+*NXTT* — Score: *34/100*
+⚡ _Previously flagged 1x since 16 Dec 2026 — signals strengthening_
+💰 Price: $nan | Cap: $92M
+📊 Rev growth 384% | Inst. 0% (undiscovered) | Cap $92M | Tight float 2.8M shares | 8-K: Reg FD Disclosure | 8-K: 8-K Event | 8-K: Material Agreement | Neutral Regime Adj
+
+🟡 WATCHLIST
+*AISP* — Score: *34/100*
+⚡ _Previously flagged 1x since 16 Dec 2026 — signals strengthening_
+💰 Price: $nan | Cap: $55M
+📊 Rev growth 429% | EPS growth 67% | Gross margin 56% | P/S 2.4x | Inst. 16% | Cap $55M | 8-K: Reg FD Disclosure | 8-K: 8-K Event | Neutral Regime Adj
+
+🟡 WATCHLIST
+*IMPP* — Score: *33/100*
+⚡ _Previously flagged 1x since 16 Dec 2026 — signals strengthening_
+💰 Price: $nan | Cap: $175M
+📊 Rev growth 64% | EPS growth 276% | ROE 24% | Gross margin 49% | FCF positive | PEG 0.0 | P/S 0.7x | Inst. 32% | Cap $175M | Neutral Regime Adj
+
+🟡 WATCHLIST
+*PVL* — Score: *33/100*
+⚡ _Previously flagged 1x since 16 Dec 2026 — signals strengthening_
+💰 Price: $nan | Cap: $63M
+📊 Rev growth 98% | EPS growth 269% | ROE 19% | Gross margin 100% | PEG 0.1 | Inst. 12% | Cap $63M | Neutral Regime Adj
+
+🟡 WATCHLIST
+*HITI* — Score: *33/100*
+⚡ _Previously flagged 1x since 16 Dec 2026 — signals strengthening_
+💰 Price: $nan | Cap: $192M
+📊 Rev growth 33% | EPS growth 1532% | FCF positive | P/S 0.3x | Inst. 9% (undiscovered) | Cap $192M | Neutral Regime Adj
+
+🟡 WATCHLIST
+*GGT* — Score: *32/100*
+⚡ _Previously flagged 1x since 16 Dec 2026 — signals strengthening_
+💰 Price: $nan | Cap: $196M
+📊 Rev growth 42% | ROE 16% | Gross margin 100% | PEG 0.9 | Inst. 8% (undiscovered) | Cap $196M | Neutral Regime Adj
+
+🟡 WATCHLIST
+*SLNH* — Score: *31/100*
+⚡ _Previously flagged 1x since 16 Dec 2026 — signals strengthening_
+💰 Price: $nan | Cap: $79M
+📊 Rev growth 80% | Gross margin 54% | P/S 1.6x | Inst. 25% | Cap $79M | 8-K: Reg FD Disclosure | 8-K: 8-K Event | 8-K: Material Agreement | Neutral Regime Adj
+
+🟡 WATCHLIST
+*AIRT* — Score: *31/100*
+⚡ _Previously flagged 1x since 16 Dec 2026 — signals strengthening_
+💰 Price: $nan | Cap: $70M
+📊 Rev growth 129% | ROE 126% | PEG 0.0 | P/S 0.2x | Inst. 25% | Cap $70M | Tight float 0.9M shares | Neutral Regime Adj
+
+🟡 WATCHLIST
+*EDRY* — Score: *31/100*
+⚡ _Previously flagged 1x since 16 Dec 2026 — signals strengthening_
+💰 Price: $nan | Cap: $95M
+📊 Rev growth 35% | ROE 16% | Gross margin 62% | FCF positive | P/S 1.4x | Inst. 12% | Cap $95M | Tight float 0.1M shares | Neutral Regime Adj
+
+──────────────────────────────
+_Scanned 2034 tickers • Top 12 picks shown_
+
