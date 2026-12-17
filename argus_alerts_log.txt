@@ -25621,3 +25621,84 @@ No high-conviction picks found today. Market may be choppy.
 👁 *Argus Daily Scan — 16 Dec 2026*
 No high-conviction picks found today. Market may be choppy.
 
+--- 2026-12-17 02:39:04 ---
+👁 *Argus Daily Scan — 17 Dec 2026*
+──────────────────────────────
+*🚀 Highest scoring picks*
+_None today_
+*📌 High scoring picks*
+🟡 WATCHLIST
+*EDRY* — Score: *50/100*
+⚡ _Previously flagged 1x since 17 Dec 2026 — signals strengthening_
+💰 Price: $35.55 | Cap: $107M
+📊 Rev growth 35% | ROE 16% | Gross margin 62% | FCF positive | P/S 1.6x | 6mo Momentum +54% | Above 200MA | Inst. 12% | Cap $107M | Tight float 0.1M shares | 🏆 Runner sim 60%
+
+🟡 WATCHLIST
+*SLSN* — Score: *49/100*
+⚡ _Previously flagged 1x since 17 Dec 2026 — signals strengthening_
+💰 Price: $1.57 | Cap: $111M
+📊 Rev growth 38% | ROE 10% | FCF positive | P/S 1.8x | 6mo Momentum +17% | Above 50MA | Above 200MA | Inst. 5% (undiscovered) | Cap $111M | 🏆 Runner sim 70%
+
+🟡 WATCHLIST
+*PVL* — Score: *48/100*
+⚡ _Previously flagged 1x since 17 Dec 2026 — signals strengthening_
+💰 Price: $1.9 | Cap: $63M
+📊 Rev growth 98% | EPS growth 269% | ROE 19% | Gross margin 100% | PEG 0.1 | 6mo Momentum +12% | Above 50MA | Above 200MA | Inst. 12% | Cap $63M
+
+🟡 WATCHLIST
+*SMTI* — Score: *45/100*
+⚡ _Previously flagged 1x since 17 Dec 2026 — signals strengthening_
+💰 Price: $33.09 | Cap: $304M
+📊 Gross margin 93% | FCF positive | P/S 2.7x | 6mo Momentum +50% | Above 50MA | Above 200MA | Inst. 32% | Cap $304M | Tight float 3.8M shares | 🏆 Runner sim 87% (near historical runners)
+
+🟡 WATCHLIST
+*GUER* — Score: *45/100*
+⚡ _Previously flagged 1x since 17 Dec 2026 — signals strengthening_
+💰 Price: $9.01 | Cap: $189M
+📊 Rev growth 61% | Gross margin 70% | FCF positive | 6mo Momentum +216% | Above 50MA | Above 200MA | Inst. 35% | Cap $189M
+
+🟡 WATCHLIST
+*JRSH* — Score: *44/100*
+⚡ _Previously flagged 1x since 17 Dec 2026 — signals strengthening_
+💰 Price: $6.27 | Cap: $80M
+📊 Rev growth 20% | EPS growth 340% | ROE 10% | FCF positive | PEG 0.2 | P/S 0.4x | 6mo Momentum +43% | Above 200MA | Inst. 16% | Cap $80M | 🏆 Runner sim 68%
+
+🟡 WATCHLIST
+*FBYD* — Score: *41/100*
+⚡ _Previously flagged 1x since 17 Dec 2026 — signals strengthening_
+💰 Price: $nan | Cap: $289M
+📊 Rev growth 80% | Gross margin 62% | ⚡ Volume spike 2x | Inst. 10% (undiscovered) | Cap $289M | 8-K: Other Events | 8-K: 8-K Event
+
+🟡 WATCHLIST
+*CLST* — Score: *41/100*
+⚡ _Previously flagged 1x since 17 Dec 2026 — signals strengthening_
+💰 Price: $17.07 | Cap: $69M
+📊 Rev growth 117% | EPS growth 108% | FCF positive | PEG 0.9 | Above 200MA | Inst. 28% | Cap $69M | Tight float 2.6M shares
+
+🟡 WATCHLIST
+*KINS* — Score: *41/100*
+⚡ _Previously flagged 1x since 17 Dec 2026 — signals strengthening_
+💰 Price: $19.32 | Cap: $280M
+📊 Rev growth 21% | EPS growth 61% | ROE 34% | FCF positive | PEG 0.1 | P/S 1.1x | 6mo Momentum +20% | Above 200MA | Inst. 56% | Cap $280M | 8-K: Officer/Director Change
+
+🟡 WATCHLIST
+*VAI* — Score: *40/100*
+⚡ _Previously flagged 1x since 17 Dec 2026 — signals strengthening_
+💰 Price: $2.82 | Cap: $57M
+📊 Cash runway 20q | Pre-revenue | 6mo Momentum +103% | Above 50MA | Above 200MA | Inst. 0% (undiscovered) | Cap $57M | 🏆 Runner sim 70%
+
+🟡 WATCHLIST
+*SANG* — Score: *39/100*
+⚡ _Previously flagged 1x since 17 Dec 2026 — signals strengthening_
+💰 Price: $4.95 | Cap: $166M
+📊 Gross margin 70% | FCF positive | P/S 0.8x | 6mo Momentum +37% | Above 50MA | Above 200MA | ⚡ Volume spike 1.5x | Inst. 48% | Cap $166M | 🏆 Runner sim 73%
+
+🟡 WATCHLIST
+*VRA* — Score: *38/100*
+⚡ _Previously flagged 1x since 17 Dec 2026 — signals strengthening_
+💰 Price: $5.84 | Cap: $168M
+📊 Gross margin 53% | FCF positive | P/S 0.6x | 6mo Momentum +50% | Above 200MA | Inst. 38% | Cap $168M | 8-K: Earnings Results | 8-K: 8-K Event | 8-K: Officer/Director Change | 🏆 Runner sim 64%
+
+──────────────────────────────
+_Scanned 1019 tickers • Top 12 picks shown_
+
