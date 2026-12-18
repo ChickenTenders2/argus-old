@@ -25710,3 +25710,84 @@ No high-conviction picks found today. Market may be choppy.
 👁 *Argus Daily Scan — 17 Dec 2026*
 No high-conviction picks found today. Market may be choppy.
 
+--- 2026-12-18 02:40:25 ---
+👁 *Argus Daily Scan — 18 Dec 2026*
+──────────────────────────────
+*🚀 Highest scoring picks*
+_None today_
+*📌 High scoring picks*
+🟡 WATCHLIST
+*UG* — Score: *37/100*
+⚡ _Previously flagged 1x since 18 Dec 2026 — signals strengthening_
+💰 Price: $8.1 | Cap: $37M
+📊 Rev growth 54% | EPS growth 247% | ROE 29% | Gross margin 50% | FCF positive | P/S 3.0x | 6mo Momentum +20% | Above 50MA | Above 200MA | Inst. 19% | Tight float 3.0M shares | Bear Regime Adj
+
+🟡 WATCHLIST
+*FRD* — Score: *34/100*
+⚡ _Previously flagged 1x since 18 Dec 2026 — signals strengthening_
+💰 Price: $40.09 | Cap: $289M
+📊 Rev growth 88% | EPS growth 589% | ROE 25% | P/S 0.3x | 6mo Momentum +8% | Above 50MA | Above 200MA | Inst. 56% | Cap $289M | 8-K: Other Events | 8-K: 8-K Event | Bear Regime Adj
+
+🟡 WATCHLIST
+*FBYD* — Score: *33/100*
+⚡ _Previously flagged 1x since 18 Dec 2026 — signals strengthening_
+💰 Price: $nan | Cap: $328M
+📊 Rev growth 80% | Gross margin 62% | ⚡ Volume spike 2x | Inst. 10% (undiscovered) | Cap $328M | 8-K: Other Events | 8-K: 8-K Event | Bear Regime Adj
+
+🟡 WATCHLIST
+*WFCF* — Score: *30/100*
+⚡ _Previously flagged 1x since 18 Dec 2026 — signals strengthening_
+💰 Price: $13.5 | Cap: $67M
+📊 ROE 11% | FCF positive | P/S 2.6x | 6mo Momentum +21% | Above 200MA | Inst. 25% | Cap $67M | Tight float 1.6M shares | 🏆 Runner sim 77% (near historical runners) | Bear Regime Adj
+
+🟡 WATCHLIST
+*OCC* — Score: *30/100*
+⚡ _Previously flagged 1x since 18 Dec 2026 — signals strengthening_
+💰 Price: $nan | Cap: $114M
+📊 Rev growth 22% | EPS growth 485% | ROE 16% | FCF positive | P/S 1.4x | ⚡ Volume spike 2x | Inst. 22% | Cap $114M | Bear Regime Adj
+
+🟡 WATCHLIST
+*MWYN* — Score: *30/100*
+⚡ _Previously flagged 1x since 18 Dec 2026 — signals strengthening_
+💰 Price: $nan | Cap: $14M
+📊 Rev growth 6563% | P/S 1.8x | ⚡ Volume spike 2x | Inst. 2% (undiscovered) | 8-K: Material Agreement | 8-K: Reg FD Disclosure | 8-K: 8-K Event | Bear Regime Adj
+
+🟡 WATCHLIST
+*CLST* — Score: *30/100*
+⚡ _Previously flagged 1x since 18 Dec 2026 — signals strengthening_
+💰 Price: $nan | Cap: $69M
+📊 Rev growth 117% | EPS growth 108% | FCF positive | PEG 0.9 | Inst. 28% | Cap $69M | Tight float 2.6M shares | Bear Regime Adj
+
+🟡 WATCHLIST
+*CULP* — Score: *29/100*
+⚡ _Previously flagged 1x since 18 Dec 2026 — signals strengthening_
+💰 Price: $4.16 | Cap: $53M
+📊 P/S 0.3x | 6mo Momentum +32% | Above 50MA | Above 200MA | Inst. 54% | Cap $53M | 8-K: Earnings Results | 8-K: 8-K Event | 🏆 Runner sim 78% (near historical runners) | Bear Regime Adj
+
+🟡 WATCHLIST
+*RMTX* — Score: *29/100*
+⚡ _Previously flagged 1x since 18 Dec 2026 — signals strengthening_
+💰 Price: $34.03 | Cap: $105M
+📊 Rev growth 4141% | P/S 2.2x | Above 50MA | Above 200MA | Inst. 14% | Cap $105M | 🏆 Runner sim 64% | Bear Regime Adj
+
+🟡 WATCHLIST
+*CRE* — Score: *28/100*
+⚡ _Previously flagged 1x since 18 Dec 2026 — signals strengthening_
+💰 Price: $nan | Cap: $5M
+📊 Rev growth 89% | EPS growth 112% | ROE 35% | Gross margin 46% | PEG 0.1 | P/S 0.0x | Inst. 2% (undiscovered) | Tight float 1.1M shares | Bear Regime Adj
+
+🟡 WATCHLIST
+*HITI* — Score: *28/100*
+⚡ _Previously flagged 1x since 18 Dec 2026 — signals strengthening_
+💰 Price: $nan | Cap: $190M
+📊 Rev growth 33% | EPS growth 1532% | FCF positive | P/S 0.3x | Inst. 9% (undiscovered) | Cap $190M | Bear Regime Adj
+
+🟡 WATCHLIST
+*JVA* — Score: *26/100*
+⚡ _Previously flagged 1x since 18 Dec 2026 — signals strengthening_
+💰 Price: $4.64 | Cap: $26M
+📊 ROE 16% | FCF positive | PEG 0.1 | P/S 0.3x | 6mo Momentum +39% | Above 200MA | Inst. 21% | Tight float 4.6M shares | 🏆 Runner sim 70% | Bear Regime Adj
+
+──────────────────────────────
+_Scanned 2475 tickers • Top 12 picks shown_
+
