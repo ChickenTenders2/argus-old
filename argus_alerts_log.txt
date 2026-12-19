@@ -25876,3 +25876,84 @@ _None today_
 ──────────────────────────────
 _Scanned 1321 tickers • Top 12 picks shown_
 
+--- 2026-12-19 02:23:34 ---
+👁 *Argus Daily Scan — 19 Dec 2026*
+──────────────────────────────
+*🚀 Highest scoring picks*
+_None today_
+*📌 High scoring picks*
+🟡 WATCHLIST
+*FBYD* — Score: *33/100*
+⚡ _Previously flagged 1x since 19 Dec 2026 — signals strengthening_
+💰 Price: $nan | Cap: $371M
+📊 Rev growth 80% | Gross margin 62% | ⚡ Volume spike 2x | Inst. 10% (undiscovered) | Cap $371M | 8-K: Other Events | 8-K: 8-K Event | Bear Regime Adj
+
+🟡 WATCHLIST
+*PUSA* — Score: *31/100*
+⚡ _Previously flagged 1x since 19 Dec 2026 — signals strengthening_
+💰 Price: $nan | Cap: $403M
+📊 Rev growth 861% | ⚡ Volume spike 2x | Inst. 2% (undiscovered) | Cap $403M | Tight float 0.1M shares | 8-K: Officer/Director Change | 8-K: 8-K Event | Bear Regime Adj
+
+🟡 WATCHLIST
+*TKLF* — Score: *30/100*
+⚡ _Previously flagged 1x since 19 Dec 2026 — signals strengthening_
+💰 Price: $nan | Cap: $12M
+📊 Rev growth 63% | PEG 0.4 | P/S 0.0x | ⚡ Volume spike 2x | Inst. 1% (undiscovered) | Tight float 0.4M shares | 🏆 Runner sim 63% | Bear Regime Adj
+
+🟡 WATCHLIST
+*PXS* — Score: *30/100*
+⚡ _Previously flagged 1x since 19 Dec 2026 — signals strengthening_
+💰 Price: $nan | Cap: $54M
+📊 Rev growth 26% | EPS growth 232% | ROE 12% | Gross margin 64% | FCF positive | P/S 1.2x | Inst. 7% (undiscovered) | Cap $54M | Tight float 4.1M shares | Bear Regime Adj
+
+🟡 WATCHLIST
+*YYAI* — Score: *30/100*
+⚡ _Previously flagged 1x since 19 Dec 2026 — signals strengthening_
+💰 Price: $nan | Cap: $5M
+📊 Rev growth 608% | FCF positive | P/S 0.1x | ⚡ Volume spike 2x | Inst. 3% (undiscovered) | Tight float 4.6M shares | 8-K: 8-K Event | 🏆 Runner sim 67% | Bear Regime Adj
+
+🟡 WATCHLIST
+*PMAX* — Score: *30/100*
+⚡ _Previously flagged 1x since 19 Dec 2026 — signals strengthening_
+💰 Price: $nan | Cap: $1M
+📊 Rev growth 73% | Gross margin 50% | P/S 0.0x | ⚡ Volume spike 2x | Inst. 1% (undiscovered) | Tight float 0.3M shares | 🏆 Runner sim 62% | Bear Regime Adj
+
+🟡 WATCHLIST
+*CRE* — Score: *28/100*
+⚡ _Previously flagged 1x since 19 Dec 2026 — signals strengthening_
+💰 Price: $nan | Cap: $5M
+📊 Rev growth 89% | EPS growth 112% | ROE 35% | Gross margin 46% | PEG 0.0 | P/S 0.0x | Inst. 2% (undiscovered) | Tight float 1.1M shares | Bear Regime Adj
+
+🟡 WATCHLIST
+*GOW* — Score: *28/100*
+⚡ _Previously flagged 1x since 19 Dec 2026 — signals strengthening_
+💰 Price: $nan | Cap: $88M
+📊 Rev growth 43% | EPS growth 38% | Gross margin 59% | P/S 1.5x | Inst. 2% (undiscovered) | Cap $88M | Tight float 4.9M shares | Bear Regime Adj
+
+🟡 WATCHLIST
+*XLAB* — Score: *28/100*
+⚡ _Previously flagged 1x since 19 Dec 2026 — signals strengthening_
+💰 Price: $nan | Cap: $150M
+📊 Rev growth 68% | Inst. 5% (undiscovered) | Cap $150M | 8-K: Reg FD Disclosure | 8-K: 8-K Event | 8-K: Material Agreement | Options: bullish call flow | Bear Regime Adj
+
+🟡 WATCHLIST
+*ATPC* — Score: *27/100*
+⚡ _Previously flagged 1x since 19 Dec 2026 — signals strengthening_
+💰 Price: $nan | Cap: $1M
+📊 Cash runway 146q | Gross margin 57% | Pre-revenue | P/S 1.0x | ⚡ Volume spike 2x | Inst. 4% (undiscovered) | Tight float 0.4M shares | 8-K: Officer/Director Change | 8-K: Officer/Director Change | 🏆 Runner sim 80% (near historical runners) | Bear Regime Adj
+
+🟡 WATCHLIST
+*PARA* — Score: *26/100*
+⚡ _Previously flagged 1x since 19 Dec 2026 — signals strengthening_
+💰 Price: $nan | Cap: $2M
+📊 Rev growth 65% | Gross margin 81% | P/S 0.2x | Inst. 0% (undiscovered) | Tight float 0.7M shares | 8-K: Material Agreement | 8-K: 8-K Event | Bear Regime Adj
+
+🟡 WATCHLIST
+*FUSB* — Score: *26/100*
+⚡ _Previously flagged 1x since 19 Dec 2026 — signals strengthening_
+💰 Price: $16.8 | Cap: $86M
+📊 EPS growth 12% | FCF positive | PEG 0.6 | P/S 2.1x | Above 50MA | Above 200MA | Inst. 21% | Cap $86M | Tight float 3.9M shares | 🏆 Runner sim 61% | Bear Regime Adj
+
+──────────────────────────────
+_Scanned 2313 tickers • Top 12 picks shown_
+
