@@ -26228,3 +26228,84 @@ _Scanned 5189 tickers • Top 12 picks shown_
 👁 *Argus Daily Scan — 24 Dec 2026*
 No high-conviction picks found today. Market may be choppy.
 
+--- 2026-12-24 20:27:36 ---
+👁 *Argus Daily Scan — 24 Dec 2026*
+──────────────────────────────
+*🚀 Highest scoring picks*
+_None today_
+*📌 High scoring picks*
+🟡 WATCHLIST
+*CHA* — Score: *66/100*
+⚡ _Previously flagged 1x since 24 Dec 2026 — signals strengthening_
+💰 Price: $14.01 | Cap: $2673M
+📊 Rev growth 25% | EPS growth 26% | ROE 17% | FCF positive | PEG 0.3 | P/S 0.2x | 6mo Momentum +37% | Above 50MA | Above 200MA | RS vs IWM +48% | Inst. 9% (undiscovered) | Cap $2673M | 🏆 Runner sim 72% | Bull Regime Adj
+
+🟡 WATCHLIST
+*ATER* — Score: *59/100*
+⚡ _Previously flagged 1x since 24 Dec 2026 — signals strengthening_
+💰 Price: $2.29 | Cap: $600M
+📊 Rev growth 15% | Gross margin 57% | 6mo Momentum +71% | Above 50MA | Above 200MA | ⚡ Volume spike 1.5x | RS vs IWM +257% | Inst. 0% (undiscovered) | Cap $600M | 8-K: Other Events | 8-K: 8-K Event | 8-K: Officer/Director Change | Bull Regime Adj
+
+🟡 WATCHLIST
+*QNST* — Score: *59/100*
+⚡ _Previously flagged 1x since 24 Dec 2026 — signals strengthening_
+💰 Price: $20.99 | Cap: $1203M
+📊 Rev growth 46% | EPS growth 267% | ROE 32% | FCF positive | PEG 0.3 | P/S 0.8x | 6mo Momentum +44% | Above 50MA | Above 200MA | RS vs IWM +52% | Cap $1203M | Bull Regime Adj
+
+🟡 WATCHLIST
+*KNSA* — Score: *59/100*
+⚡ _Previously flagged 1x since 24 Dec 2026 — signals strengthening_
+💰 Price: $105.38 | Cap: $8280M
+📊 Rev growth 58% | EPS growth 144% | ROE 18% | Gross margin 54% | FCF positive | PEG 0.4 | 6mo Momentum +69% | Above 50MA | Above 200MA | RS vs IWM +42% | Cap $8280M | Bull Regime Adj
+
+🟡 WATCHLIST
+*SLDE* — Score: *59/100*
+⚡ _Previously flagged 1x since 24 Dec 2026 — signals strengthening_
+💰 Price: $26.65 | Cap: $3125M
+📊 Rev growth 36% | EPS growth 38% | ROE 51% | Gross margin 65% | FCF positive | PEG 0.1 | P/S 2.1x | 6mo Momentum +44% | Above 50MA | Above 200MA | RS vs IWM +28% | Inst. 58% | Cap $3125M | Bull Regime Adj
+
+🟡 WATCHLIST
+*SCZM* — Score: *58/100*
+⚡ _Previously flagged 1x since 24 Dec 2026 — signals strengthening_
+💰 Price: $8.79 | Cap: $817M
+📊 Rev growth 92% | EPS growth 122% | ROE 29% | Gross margin 43% | FCF positive | PEG 0.1 | P/S 1.6x | 6mo Momentum +35% | Above 50MA | Above 200MA | Inst. 14% | Cap $817M | Bull Regime Adj
+
+🟡 WATCHLIST
+*IQMX* — Score: *58/100*
+⚡ _Previously flagged 1x since 24 Dec 2026 — signals strengthening_
+💰 Price: $13.46 | Cap: $2700M
+📊 Rev growth 51% | Gross margin 48% | 6mo Momentum +25% | Above 50MA | Above 200MA | RS vs IWM +35% | Inst. 3% (undiscovered) | Cap $2700M | Bull Regime Adj
+
+🟡 WATCHLIST
+*HSAI* — Score: *57/100*
+⚡ _Previously flagged 1x since 24 Dec 2026 — signals strengthening_
+💰 Price: $17.77 | Cap: $2773M
+📊 Rev growth 34% | Gross margin 40% | PEG 0.2 | P/S 0.8x | 6mo Momentum +13% | Above 50MA | Above 200MA | ⚡ Volume spike 1.5x | RS vs IWM +18% | Inst. 32% | Cap $2773M | 🏆 Runner sim 68% | Bull Regime Adj
+
+🟡 WATCHLIST
+*RCEL* — Score: *57/100*
+⚡ _Previously flagged 1x since 24 Dec 2026 — signals strengthening_
+💰 Price: $19.57 | Cap: $620M
+📊 Rev growth 53% | Gross margin 82% | 6mo Momentum +360% | Above 50MA | Above 200MA | RS vs IWM +72% | Inst. 30% | Cap $620M | Bull Regime Adj
+
+🟡 WATCHLIST
+*CDNA* — Score: *57/100*
+⚡ _Previously flagged 1x since 24 Dec 2026 — signals strengthening_
+💰 Price: $82.63 | Cap: $4342M
+📊 Rev growth 39% | EPS growth 1067% | ROE 33% | Gross margin 71% | FCF positive | PEG 0.5 | 6mo Momentum +182% | Above 50MA | Above 200MA | RS vs IWM +32% | Cap $4342M | Bull Regime Adj
+
+🟡 WATCHLIST
+*CMRC* — Score: *57/100*
+⚡ _Previously flagged 1x since 24 Dec 2026 — signals strengthening_
+💰 Price: $4.16 | Cap: $347M
+📊 Gross margin 76% | FCF positive | P/S 1.0x | 6mo Momentum +37% | Above 50MA | Above 200MA | ⚡ Volume spike 2x | RS vs IWM +35% | Cap $347M | 8-K: Material Agreement | 8-K: 8-K Event | 8-K: Other Events | 🏆 Runner sim 61% | Bull Regime Adj
+
+🟡 WATCHLIST
+*TRMD* — Score: *57/100*
+⚡ _Previously flagged 1x since 24 Dec 2026 — signals strengthening_
+💰 Price: $38.14 | Cap: $3924M
+📊 Rev growth 46% | EPS growth 148% | ROE 32% | Gross margin 59% | FCF positive | PEG 0.1 | P/S 2.0x | 6mo Momentum +62% | Above 50MA | Above 200MA | RS vs IWM +16% | Inst. 42% | Cap $3924M | Bull Regime Adj
+
+──────────────────────────────
+_Scanned 1310 tickers • Top 12 picks shown_
+
