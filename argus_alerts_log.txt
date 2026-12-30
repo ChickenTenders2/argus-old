@@ -26730,3 +26730,84 @@ No high-conviction picks found today. Market may be choppy.
 👁 *Argus Daily Scan — 29 Dec 2026*
 No high-conviction picks found today. Market may be choppy.
 
+--- 2026-12-30 05:56:10 ---
+👁 *Argus Daily Scan — 30 Dec 2026*
+──────────────────────────────
+*🚀 Highest scoring picks*
+_None today_
+*📌 High scoring picks*
+🟡 WATCHLIST
+*LBTYB* — Score: *64/100*
+⚡ _Previously flagged 1x since 30 Dec 2026 — signals strengthening_
+💰 Price: $16.96 | Cap: $5637M
+📊 Rev growth 59% | Gross margin 68% | P/S 1.0x | 6mo Momentum +28% | Above 50MA | Above 200MA | RS vs IWM +43% | Inst. 0% (undiscovered) | Cap $5637M | 8-K: Reg FD Disclosure | 8-K: Other Events | 8-K: 8-K Event
+
+🟡 WATCHLIST
+*CHA* — Score: *60/100*
+⚡ _Previously flagged 1x since 30 Dec 2026 — signals strengthening_
+💰 Price: $13.98 | Cap: $2667M
+📊 Rev growth 25% | EPS growth 26% | ROE 17% | FCF positive | PEG 0.3 | P/S 0.2x | 6mo Momentum +37% | Above 50MA | Above 200MA | RS vs IWM +44% | Inst. 9% (undiscovered) | Cap $2667M | 🏆 Runner sim 72%
+
+🟡 WATCHLIST
+*JXG* — Score: *57/100*
+⚡ _Previously flagged 1x since 30 Dec 2026 — signals strengthening_
+💰 Price: $16.48 | Cap: $360M
+📊 Rev growth 172% | P/S 2.8x | 6mo Momentum +43% | Above 50MA | Above 200MA | RS vs IWM +119% | Inst. 0% (undiscovered) | Cap $360M | 🏆 Runner sim 73%
+
+🟡 WATCHLIST
+*SHIP* — Score: *57/100*
+⚡ _Previously flagged 1x since 30 Dec 2026 — signals strengthening_
+💰 Price: $17.43 | Cap: $378M
+📊 Rev growth 22% | EPS growth 97% | ROE 25% | Gross margin 71% | PEG 0.3 | P/S 1.8x | 6mo Momentum +37% | Above 50MA | Above 200MA | RS vs IWM +13% | Inst. 27% | Cap $378M
+
+🟡 WATCHLIST
+*FRD* — Score: *56/100*
+⚡ _Previously flagged 1x since 30 Dec 2026 — signals strengthening_
+💰 Price: $46.96 | Cap: $338M
+📊 Rev growth 88% | EPS growth 589% | ROE 25% | P/S 0.4x | 6mo Momentum +34% | Above 50MA | Above 200MA | RS vs IWM +27% | Inst. 56% | Cap $338M | 8-K: Material Agreement | 8-K: 8-K Event
+
+🟡 WATCHLIST
+*ICCC* — Score: *56/100*
+⚡ _Previously flagged 1x since 30 Dec 2026 — signals strengthening_
+💰 Price: $13.51 | Cap: $123M
+📊 Rev growth 46% | Gross margin 41% | FCF positive | PEG 0.9 | P/S 3.7x | 6mo Momentum +23% | Above 50MA | Above 200MA | RS vs IWM +42% | Inst. 24% | Cap $123M | 🏆 Runner sim 66%
+
+🟡 WATCHLIST
+*PBHC* — Score: *55/100*
+⚡ _Previously flagged 1x since 30 Dec 2026 — signals strengthening_
+💰 Price: $17.86 | Cap: $112M
+📊 Rev growth 24% | EPS growth 229% | FCF positive | P/S 3.1x | 6mo Momentum +11% | Above 50MA | Above 200MA | RS vs IWM +10% | Inst. 33% | Cap $112M | Tight float 3.6M shares | 8-K: Other Events | 8-K: 8-K Event | 🏆 Runner sim 68%
+
+🟡 WATCHLIST
+*BANL* — Score: *55/100*
+⚡ _Previously flagged 1x since 30 Dec 2026 — signals strengthening_
+💰 Price: $8.0 | Cap: $20M
+📊 Rev growth 49% | FCF positive | P/S 0.0x | 6mo Momentum +69% | Above 50MA | Above 200MA | RS vs IWM +81% | Inst. 0% (undiscovered) | Tight float 0.2M shares | 🏆 Runner sim 68%
+
+🟡 WATCHLIST
+*EDRY* — Score: *54/100*
+⚡ _Previously flagged 1x since 30 Dec 2026 — signals strengthening_
+💰 Price: $42.5 | Cap: $128M
+📊 Rev growth 35% | ROE 16% | Gross margin 62% | FCF positive | P/S 1.9x | 6mo Momentum +97% | Above 50MA | Above 200MA | Inst. 12% | Cap $128M | Tight float 0.1M shares | 🏆 Runner sim 62%
+
+🟡 WATCHLIST
+*NCEW* — Score: *54/100*
+⚡ _Previously flagged 1x since 30 Dec 2026 — signals strengthening_
+💰 Price: $19.61 | Cap: $63M
+📊 Rev growth 34% | P/S 1.2x | 6mo Momentum +19% | Above 50MA | Above 200MA | RS vs IWM +15% | Inst. 0% (undiscovered) | Cap $63M | Tight float 0.6M shares | 🏆 Runner sim 68%
+
+🟡 WATCHLIST
+*SLDE* — Score: *54/100*
+⚡ _Previously flagged 1x since 30 Dec 2026 — signals strengthening_
+💰 Price: $26.55 | Cap: $3113M
+📊 Rev growth 36% | EPS growth 38% | ROE 51% | Gross margin 65% | FCF positive | PEG 0.1 | P/S 2.1x | 6mo Momentum +42% | Above 50MA | Above 200MA | RS vs IWM +30% | Inst. 58% | Cap $3113M
+
+🟡 WATCHLIST
+*SCZM* — Score: *53/100*
+⚡ _Previously flagged 1x since 30 Dec 2026 — signals strengthening_
+💰 Price: $8.26 | Cap: $768M
+📊 Rev growth 92% | EPS growth 122% | ROE 29% | Gross margin 43% | FCF positive | PEG 0.1 | P/S 1.5x | 6mo Momentum +25% | Above 50MA | Above 200MA | Inst. 14% | Cap $768M
+
+──────────────────────────────
+_Scanned 5105 tickers • Top 12 picks shown_
+
